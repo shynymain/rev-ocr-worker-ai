@@ -1,0 +1,6 @@
+name = "rev-ocr-worker"
+main = "src/index.js"
+compatibility_date = "2025-08-01"
+
+[ai]
+binding = "AI"
