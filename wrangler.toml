@@ -1,4 +1,4 @@
-name = "rev-ocr-worker"
+name = "rev-ocr-worker-ai"
 main = "src/index.js"
 compatibility_date = "2025-08-01"
 
